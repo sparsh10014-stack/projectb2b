@@ -1,0 +1,10 @@
+# Python junk files
+__pycache__/
+*.pyc
+
+# Virtual environments (if you make one later)
+venv/
+env/
+
+# OS junk files
+.DS_Store
