@@ -26,3 +26,7 @@ def home():
 if __name__ == '__main__':
     # debug=True means if we change code, the server restarts automatically
     app.run(debug=True)
+
+
+
+#This  is our server    
