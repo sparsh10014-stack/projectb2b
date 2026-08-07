@@ -97,3 +97,5 @@ if os.path.exists(excel_file):
 else:
     new_df.to_excel(excel_file, index=False)
     print("🚀 Created a brand new structured file.")
+
+#This is the data of Faridabad which is from website to Excel sheet by Scraper   
