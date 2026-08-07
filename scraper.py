@@ -98,4 +98,4 @@ else:
     new_df.to_excel(excel_file, index=False)
     print("🚀 Created a brand new structured file.")
 
-#This is the data of Faridabad which is from website to Excel sheet by Scraper   
+#This is the data of  only Faridabad which is from website to Excel sheet by Scraper   
